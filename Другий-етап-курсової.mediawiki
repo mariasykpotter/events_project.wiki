@@ -118,3 +118,21 @@ Folium використовує leaflet.js бібліотеку для того,
  popup=name,icon=folium.Icon(icon="leaf", color=map_color), tooltip=tooltip))
  folium.LayerControl().add_to(m)
  m.save('Map.html')
+----
+*Модуль geopy
+Дає змогу рахувати географічну довготу та широту за адресою, назвою міста,країни.
+Приклад:
+ geolocator = Nominatim(user_agent="Mozilla/5.0 (Linux; U; Android 2.2) AppleWebKit/533.1 (KHTML, like Gecko) Version/4.0 
+ Mobile Safari/533.1")
+ geocode = RateLimiter(geolocator.geocode, min_delay_seconds=1)
+ coordinates = geolocator.geocode(event_location)
+ print(coordinates.latitude, coordinates.longitude)
+----
+*Модуль html 
+Для взаємодії з форматом HTML.
+**html.escape(s, quote=True)
+Конвертує символи &, <  та > HTML-safe послідовності. Допомагає включити символи (") та (') як у  n <a href="...">.
+**html.unescape(s)
+Конвертувати всі числові послідовності (e.g. &gt;, &#62;, &#x3e;) в стрінг до відповідних Unicode символів. Ця фукція допомагає втілити HTML 5 стандарт як для валідованих, так і не для валідованих символів і список з HTML 5 буквених символів.
+*flask
+Flask допомагає втілити веб-сервер, який буде опрацьовувати HTTP запити.
