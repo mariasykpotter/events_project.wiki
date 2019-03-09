@@ -35,6 +35,7 @@ __TOC__
 **Система працює з івентами по усьому світу незалежно від місцязнаходження користувача.
 
 ===Методи, які я плануюю використовувати та опис структури JSON.===
+API eventful дає змогу отримувати інформацію у 3 форматах: XML, YAML та JSON. Я обрала JSON.
 /events/get
 Отримати інформацію про запис івентів.
  {"comments":{"comment":[{"time":"2017-01-19 20:50:17","text":"That sounds like fun!","id":"239611","username":"torochristophernakamura585d7"}]},"region_abbr":"OH","latitude":"39.3360595703125","url":"http://cincinnati.eventful.com/events/martini-tasting-/E0-001-000278174-6?utm_source=apis&utm_medium=apim&utm_campaign=apic","id":"E0-001-000278174-6","privacy":"1","links":{"link":[{"time":"2015-01-13 14:08:55","url":"http://foo.com","id":"33399387","type":"Info","description":"More Info<img alt=\"some\" src=\"http://img385.imageshack.us/img385/8363/fillerbu1.jpg\">","username":"edepotinc"}]},"images":null,"longitude":"-84.4053573608398","country_abbr":"USA","region":"Ohio","start_time":"2005-08-24 12:00:00","description":"Sample drinks made with featured vodkas.","properties":{"property":[{"value":"1","name":"do_not_promote","id":"2866786"}]},"modified":"2009-07-06 04:06:29","performers":{"performer":[{"creator":"wilwheaton","linker":"dipalisikand","name":"Wil Wheaton","url":"http://concerts.eventful.com/Wil-Wheaton?utm_source=apis&utm_medium=apim&utm_campaign=apic","id":"P0-001-000000567-9","short_bio":"Author, Blogger, Actor"}]},"price":null,"title":"Martini Tasting","geocode_type":"Zip Code Based GeoCodes","city":"West Chester","country":"United States","owner":"evdb","categories":{"category":[{"name":"Concerts &amp; Tour Dates","id":"music"}]},"tags":{"tag":[{"owner":"evdb","id":"actor","title":"actor"}]},"created":"2005-07-28 13:09:09","venue_id":"V0-001-000108360-1","stop_time":null,"venue_name":"Encore Cafe - West Chester"}
@@ -67,14 +68,9 @@ __TOC__
 Шукати запис юзера.
  {"search":{"-version":"0.2","total_items":"1","page_size":"10","page_count":"1","page_number":"1","page_items":"1","first_item":"1","last_item":"1","search_time":"0.003","users":{"user":{"username":"eventor"}}}}
 ----
-/users/groups/list
-Наводить збережені юзером локації.
-----
 /users/going/add
 Позначити як "Я ЙДУ!!!" до події.
-===Вказати формат, структуру згідно формату та відповідні до структури всі елементи JSON===
-===Описати можливості модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується.
-
-
+ {"response":{"-status":"ok","message":"Event added successfully."}}
+===Описати можливості модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується===
 
 
