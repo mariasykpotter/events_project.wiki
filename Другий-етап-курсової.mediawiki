@@ -71,6 +71,49 @@ API eventful дає змогу отримувати інформацію у 3 ф
 /users/going/add
 Позначити як "Я ЙДУ!!!" до події.
  {"response":{"-status":"ok","message":"Event added successfully."}}
-===Описати можливості модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується===
-
-
+===Можливості модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується===
+*Модуль datetime спростить обробку ввеедних користувачем даних щодо часу та дати події.
+Модуль datetime представляє класи для обробки дати і часу. Забезпечує легкість маніпулювання датою, часом, і щонайголовншіе їх частинами.
+**Клас datetime.date(year, month, day) - стандартна дата. Атрибути: year, month, day. Незмінний об'єкт.
+**Клас datetime.time(hour=0, minute=0, second=0, microsecond=0, tzinfo=None) - стандартний час, який не залежить від дати. Атрибути: hour, minute, second, microsecond, tzinfo.
+**Клас datetime.datetime(year, month, day, hour=0, minute=0, second=0, microsecond=0, tzinfo=None) - комбінація дати і часу.
+**Клас datetime.today() - об'єкт datetime з текучою датою та часом. Працює так, як і datetime.now() со значением tz=None.
+Дозволятиме мені валудувати введену користувачем дату і час, щоб часом користувач не ввів дату дня, який уже минув.
+----
+*Модуль json дозволяє кодувати та декодувати дані отримані з JSON. За допомогою команд load, loads, dump, dumps та вбудованих класів json.JSONDecoder(object_hook=None, parse_float=None, parse_int=None, parse_constant=None, strict=True, object_pairs_hook=None)  та json.JSONEncoder(skipkeys=False, ensure_ascii=True, check_circular=True, allow_nan=True, sort_keys=False, indent=None, separators=None, default=None).
+----
+*Модуль requests
+Дозволяє робити запити до HTTP.
+Переваги модуля requests:
+**Багато методів http автенфікації 
+**Сесії з cookies
+**Різноманітні методи на кшталт json, які обгортають дані у формат даного типу. 
+**Проксування
+**Грамотна і логічна обробка з вийнятками
+----
+*Модуль folium.
+Folium використовує leaflet.js бібліотеку для того, щоб відображати дані на карті.
+**folium.Map(location=None, width='100%', height='100%') 
+Створює карту за заданими параметрами.
+**map.FeatureGroup()
+Створює шар на карті та називає його.
+**map.Layer()
+Абстрактний клас для усього, що є у цьому шарі на карті.
+**map.LayerControl()
+Контроль за шарами, можливість переключатись між ними.
+**map.Marker()
+Можливість створювати маркери.
+**map.Tooltip()
+Створення напису при наведенні на об’єкт.
+**map.add_to('назва карти') 
+Додати об'єкт до карти(позначку переважно).
+**map.add_child()
+Додавання шару на карту.
+**map.save() 
+Збереження карти.
+Приклад використання деяких вище вказаних методів:
+m = folium.Map()
+location_layer = folium.FeatureGroup(name='name')
+location_layer.add_child(folium.Marker(location=[coordinates.latitude, coordinates.longitude], popup=name,icon=folium.Icon(icon="leaf", color=map_color), tooltip=tooltip))
+folium.LayerControl().add_to(m)
+m.save('Map.html')
