@@ -112,8 +112,9 @@ Folium використовує leaflet.js бібліотеку для того,
 **map.save() 
 Збереження карти.
 Приклад використання деяких вище вказаних методів:
-m = folium.Map()
-location_layer = folium.FeatureGroup(name='name')
-location_layer.add_child(folium.Marker(location=[coordinates.latitude, coordinates.longitude], popup=name,icon=folium.Icon(icon="leaf", color=map_color), tooltip=tooltip))
-folium.LayerControl().add_to(m)
-m.save('Map.html')
+ m = folium.Map()
+ location_layer = folium.FeatureGroup(name='name')
+ location_layer.add_child(folium.Marker(location=[coordinates.latitude, coordinates.longitude], 
+ popup=name,icon=folium.Icon(icon="leaf", color=map_color), tooltip=tooltip))
+ folium.LayerControl().add_to(m)
+ m.save('Map.html')
