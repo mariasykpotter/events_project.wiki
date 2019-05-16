@@ -5,7 +5,7 @@
 ----
 **UML diagram of ADT(LinkedList)**
 
-![events_adt](https://github.com/mariasykpotter/events_project/blob/master/events_adt1.jpg)
+![events_adt](https://github.com/mariasykpotter/events_project/blob/master/images/events_adt1.jpg)
 ----
 **General UML diagram for both ADT and other classes**
 ![events_mutual](https://github.com/mariasykpotter/events_project/blob/master/events_mutual1.jpg)
