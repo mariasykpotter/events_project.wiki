@@ -37,3 +37,44 @@
 
 Кінцевий продукт має такі характеристики:
 
+*Мова програмування : Python
+
+*Парадигма програмування: об'єктно-орієнтована
+
+*Використані модулі:
+**flask
+**flask_sqlalchemy
+**flask_mail
+**flask_wtf
+**wtforms,geopy
+**requests
+**threading
+**time
+**folium 
+*Поділ на класи:
+**Configuration
+**User
+**Event
+**RegistrationForm
+**LoginForm
+*Структура проекту:
+**html файли: 
+***confirm_email.html
+***email_already_exists.html
+***index.html
+***login.html
+***mail.html
+***map.html
+*** register.html
+*** register_success.html
+***profile.html. 
+**модулі: 
+***app.py - тут містяться структури даних усі, крім абстрактної, а також backend проекту. 
+***linked_list.py - тут міститься ADT Set(структура даних LinkedList)
+
+*Призначення: допомогти користувачеві максимально швидко та зручно оцінити місцезнаходження подій незалежно від їхнього місцязнаходження для вибраного проміжку часу.
+
+*Програма відповідає вимогам pep8 та містить вичерпну документацію.
+
+
+
