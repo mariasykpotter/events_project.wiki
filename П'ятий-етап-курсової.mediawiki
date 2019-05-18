@@ -58,7 +58,7 @@
 **RegistrationForm
 **LoginForm
 *Структура проекту:
-**html файли: 
+**html файли(templates): 
 ***confirm_email.html
 ***email_already_exists.html
 ***index.html
@@ -71,6 +71,11 @@
 **модулі: 
 ***app.py - тут містяться структури даних усі, крім абстрактної, а також backend проекту. 
 ***linked_list.py - тут міститься ADT Set(структура даних LinkedList)
+**пакет data:
+***data.db
+***data.json
+***cities.txt
+***requirements.txt
 
 *Призначення: допомогти користувачеві максимально швидко та зручно оцінити місцезнаходження подій незалежно від їхнього місцязнаходження для вибраного проміжку часу.
 
